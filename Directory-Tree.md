@@ -12,7 +12,8 @@
 /production
 
   /debian
-
+    /jessie
+    /wheezy
     ... Standard Debian repo structure ...
 
   /el
